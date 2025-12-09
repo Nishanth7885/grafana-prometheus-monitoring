@@ -1,0 +1,6 @@
+logs/
+screenshots/
+demo/*.mp4
+*.swp
+*.pyc
+__pycache__/
